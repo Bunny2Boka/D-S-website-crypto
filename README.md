@@ -16,6 +16,7 @@ A dependency-free static website in English, Hindi, Bengali, and Urdu. Every Tel
 - `assets/cryptorise-logo.svg` — CRYPTORISE brand logo
 - `assets/cryptorise-bull.webp` — desktop bull mascot
 - `assets/cryptorise-bull-mobile.webp` — mobile mascot crop
+- `assets/cryptorise-bull-avatar.webp` — circular mobile brand avatar
 - `favicon.svg` — site icon
 - `robots.txt` and `sitemap.xml` — search-engine metadata
 
