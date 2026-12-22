@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180" role="img" aria-labelledby="title desc">
+  <title id="title">CryptoRise</title>
+  <desc id="desc">Navy rounded-square emblem with a gold C and rising arrow, followed by the CryptoRise wordmark.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7D978"/>
+      <stop offset=".52" stop-color="#E5B747"/>
+      <stop offset="1" stop-color="#C98B24"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="164" height="164" rx="38" fill="#071426"/>
+  <path d="M124 48a56 56 0 1 0 2 82" fill="none" stroke="url(#gold)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M108 40l22 7-16 17" fill="none" stroke="url(#gold)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 108l24-24 19 17 30-33" fill="none" stroke="url(#gold)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M111 68h14v14" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="204" y="111" font-family="Inter, Montserrat, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="1.5" fill="#071426">CRYPTO<tspan fill="#E5B747">RISE</tspan></text>
+</svg>
