@@ -14,10 +14,10 @@ A dependency-free static website in English, Hindi, Bengali, and Urdu. Every Tel
 - `assets/styles.css` — shared responsive styles
 - `assets/site.js` — Meta Pixel configuration and Contact tracking
 - `assets/cryptorise-logo.svg` — CRYPTORISE brand logo
-- `assets/cryptorise-bull.webp` — desktop bull mascot
-- `assets/cryptorise-bull-mobile.webp` — mobile mascot crop
-- `assets/cryptorise-bull-avatar.webp` — circular mobile brand avatar
-- `favicon.svg` — site icon
+- `assets/cryptorise-icon.svg` — favicon and compact brand icon
+- `assets/cryptorise-bull-avatar-circle.png` — circular mobile profile image
+- `assets/cryptorise-bull-full-hero.webp` — desktop hero artwork
+- `favicon.svg` — legacy site icon
 - `robots.txt` and `sitemap.xml` — search-engine metadata
 
 No build step, package installation, backend, or external web fonts are required. Open `index.html` directly, or serve this folder with any static web host.
@@ -55,6 +55,10 @@ For complete no-JavaScript Pixel coverage after configuring an ID, replace `META
 
 The anchor uses `target="_blank"` and the tracker never calls `preventDefault`, so navigation is handled naturally by the browser. The CTA also works with JavaScript disabled.
 
+## Exchange rate
+
+The displayed USDT/INR rate is controlled by `USDT_INR_RATE` in **`assets/site.js`**. Keep it in sync with the bot's `RATES` value. The HTML value is a no-JavaScript fallback and is replaced by the configured rate when JavaScript runs.
+
 ## Deployment
 
-The production site is deployed at `https://d-s-website-crypto.vercel.app/`. The landing pages show the current `1 USDT = ₹132` quote. The `cryptorise-vscode-assets` reference folder is kept locally and ignored by Git; only the production copies under `assets/` are deployed.
+The production site is deployed at `https://d-s-website-crypto.vercel.app/`. Reference folders are kept locally and ignored by Git; only the production copies under `assets/` are deployed.
