@@ -2,7 +2,7 @@
 
 A dependency-free static website in English, Hindi, Bengali, and Urdu. Every Telegram button links directly to the official destination:
 
-`https://web.telegram.org/a/#9183684494`
+`https://t.me/usdtprimee_bot`
 
 ## Files
 
