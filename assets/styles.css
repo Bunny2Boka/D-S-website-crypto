@@ -277,3 +277,29 @@ html[lang="ur"] .eyebrow::before { background: var(--gold-light); }
   .site-footer,.language-nav,.telegram-button,.hero-visual,.mobile-brand { display: none; }
 }
 
+/* Featured gold Telegram CTA */
+.telegram-button {
+  border-color: #f7e39b;
+  color: #03291f;
+  background: linear-gradient(135deg,#f8e6a0 0%,#edc55a 46%,#d9a82f 100%);
+  box-shadow: 0 0 0 4px rgba(243,215,124,.14),0 15px 30px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.55);
+  font-weight: 800;
+  letter-spacing: .002em;
+}
+.telegram-button svg { color: #03291f; }
+.telegram-button:hover {
+  color: #021e15;
+  background: #f3d77c;
+  box-shadow: 0 0 0 5px rgba(243,215,124,.2),0 18px 34px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.6);
+}
+.telegram-button:focus-visible { outline-color: #fff3bd; outline-offset: 5px; }
+.rate-display { margin-top: 14px; }
+@media (max-width:640px) {
+  .mobile-brand { margin-bottom: 16px; }
+  .hero-copy .telegram-button { order: 3; }
+  .hero-copy .rate-display { order: 4; }
+  .hero-copy .supporting-copy { order: 5; }
+  .hero-copy .telegram-button { margin-top: 20px; }
+  .hero-copy .rate-display { margin-top: 12px; }
+}
+

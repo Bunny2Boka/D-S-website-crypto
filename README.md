@@ -4,7 +4,7 @@ A dependency-free static website in English, Hindi, Bengali, and Urdu for the Co
 
 `https://t.me/Coinbit24_bot`
 
-The separate CRYPTORISE Telegram community is unchanged. Its name remains as the mobile community label; the bot CTA and the community are intentionally kept distinct.
+The separate CRYPTORISE Telegram community is unchanged. Its identity remains as an accessible label on the mobile avatar; the bot CTA and the community are intentionally kept distinct.
 
 ## Files
 
