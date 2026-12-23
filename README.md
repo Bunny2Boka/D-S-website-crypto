@@ -68,7 +68,16 @@ The anchor uses `target="_blank"` and the tracker never calls `preventDefault`, 
 
 ## Exchange rate
 
-The displayed USDT/INR rate is controlled by `USDT_INR_RATE` in **`assets/site.js`**. Keep it in sync with the bot's `RATES` value. The HTML value is a no-JavaScript fallback and is replaced by the configured rate when JavaScript runs.
+The INR base rate is controlled by `USDT_INR_RATE` in **`assets/site.js`**. Keep it in sync with the bot's `RATES` value.
+
+The English and Hindi pages display INR. The Bengali page displays BDT and the Urdu page displays PKR. They are calculated from the INR base with `INR_TO_PKR` and `INR_TO_BDT` in the same configuration object. The supplied seed values were taken from the current INR cross-rates on 23 December 2026:
+
+```js
+INR_TO_PKR: 2.983277,
+INR_TO_BDT: 1.34951
+```
+
+With an INR base of 135, this displays approximately `Rs 402.74` in Urdu and `৳182.18` in Bengali. Update both conversion factors whenever currency values change. The HTML amounts are no-JavaScript fallbacks and must be updated alongside the configuration; JavaScript replaces them with calculated values when available.
 
 ## Deployment
 

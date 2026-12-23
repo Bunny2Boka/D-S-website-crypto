@@ -7,11 +7,15 @@
  * Leave it empty to disable Meta Pixel completely. See README.md for testing.
  *
  * USDT_INR_RATE: keep this in sync with the RATES value in the Telegram bot.
- * Every page renders it into the rate card; the HTML value remains the no-JS fallback.
+ * INR_TO_PKR and INR_TO_BDT convert that INR base into the Urdu and Bengali
+ * pages' local currencies. Update both conversion factors when currency
+ * values change. HTML amounts remain the no-JavaScript fallbacks.
  */
 window.CRYPTORISE_CONFIG = {
   META_PIXEL_ID: '',
-  USDT_INR_RATE: 132
+  USDT_INR_RATE: 135,
+  INR_TO_PKR: 2.983277,
+  INR_TO_BDT: 1.34951
 };
 
 (function () {
@@ -19,14 +23,24 @@ window.CRYPTORISE_CONFIG = {
 
   function renderRate() {
     var rate = Number(window.CRYPTORISE_CONFIG.USDT_INR_RATE);
+    var config = window.CRYPTORISE_CONFIG;
     if (!Number.isFinite(rate) || rate <= 0) return;
 
-    var formatted = new Intl.NumberFormat('en-IN', {
-      maximumFractionDigits: 2
-    }).format(rate);
+    var currencies = {
+      INR: { factor: 1, locale: 'en-IN', prefix: '\u20b9' },
+      PKR: { factor: Number(config.INR_TO_PKR), locale: 'en-PK', prefix: 'Rs ' },
+      BDT: { factor: Number(config.INR_TO_BDT), locale: 'bn-BD', prefix: '\u09f3' }
+    };
 
     document.querySelectorAll('[data-usdt-inr-rate]').forEach(function (node) {
-      node.textContent = '\u20b9' + formatted;
+      var currency = currencies[node.dataset.currency] || currencies.INR;
+      if (!Number.isFinite(currency.factor) || currency.factor <= 0) return;
+
+      var localRate = rate * currency.factor;
+      node.dataset.localizedValue = localRate.toFixed(2);
+      node.textContent = currency.prefix + new Intl.NumberFormat(currency.locale, {
+        maximumFractionDigits: 2
+      }).format(localRate);
     });
   }
 
