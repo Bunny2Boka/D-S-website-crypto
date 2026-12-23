@@ -1,8 +1,10 @@
-# CRYPTORISE Telegram landing page
+# Coinbit24 Telegram landing page
 
-A dependency-free static website in English, Hindi, Bengali, and Urdu. Every Telegram button links directly to the official destination:
+A dependency-free static website in English, Hindi, Bengali, and Urdu for the Coinbit24 USDT/INR desk. Every customer-contact button links directly to the official Coinbit24 bot:
 
-`https://t.me/usdtprimee_bot`
+`https://t.me/Coinbit24_bot`
+
+The separate CRYPTORISE Telegram community is unchanged. Its name remains as the mobile community label; the bot CTA and the community are intentionally kept distinct.
 
 ## Files
 
@@ -11,16 +13,25 @@ A dependency-free static website in English, Hindi, Bengali, and Urdu. Every Tel
 - `bn.html` — Bengali landing page
 - `ur.html` — Urdu landing page (`dir="rtl"`)
 - `privacy.html` and `terms.html` — legal information
-- `assets/styles.css` — shared responsive styles
-- `assets/site.js` — Meta Pixel configuration and Contact tracking
-- `assets/cryptorise-logo.svg` — CRYPTORISE brand logo
-- `assets/cryptorise-icon.svg` — favicon and compact brand icon
-- `assets/cryptorise-bull-avatar-circle.png` — circular mobile profile image
-- `assets/cryptorise-bull-full-hero.webp` — desktop hero artwork
-- `favicon.svg` — legacy site icon
+- `assets/styles.css` — shared responsive forest-green and gold design
+- `assets/site.js` — Meta Pixel configuration, rate rendering, and Contact tracking
+- `assets/coinbit24-logo.svg` and `assets/coinbit24-logo-light.svg` — supplied brand logo
+- `assets/coinbit24-icon.svg` — compact icon
+- `assets/favicon-*.png` — supplied favicon and app icon sizes
+- `assets/coinbit24-telegram-profile-512.png` — supplied bot profile
+- `assets/coinbit24-telegram-profile-256.webp` — optimised mobile avatar rendered from the supplied profile
+- `assets/coinbit24-bull-hero.webp` — supplied desktop hero mascot
+- `assets/coinbit24-open-graph-1200x630.png` — supplied social preview image
+- `favicon.svg` — site icon
 - `robots.txt` and `sitemap.xml` — search-engine metadata
 
 No build step, package installation, backend, or external web fonts are required. Open `index.html` directly, or serve this folder with any static web host.
+
+## Brand and integration constraints
+
+The JavaScript configuration object remains `window.CRYPTORISE_CONFIG` so existing integrations continue to work. Brand-facing copy, metadata, logo, favicon, and artwork use Coinbit24.
+
+The Telegram CTA keeps the existing `#telegram-cta` anchor, `target="_blank"`, `rel="noopener noreferrer"`, `data-event="Contact"`, and `data-destination="telegram"` attributes. The delegated contact-tracking listener is unchanged.
 
 ## Add a Meta Pixel ID
 

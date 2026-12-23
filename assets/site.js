@@ -1,5 +1,6 @@
 /*
- * CRYPTORISE website configuration
+ * Coinbit24 website configuration
+ * (The CRYPTORISE_CONFIG object name is retained for existing integrations.)
  *
  * META_PIXEL_ID: paste the numeric Meta Pixel ID between the quotes, for example:
  *   META_PIXEL_ID: '123456789012345'
