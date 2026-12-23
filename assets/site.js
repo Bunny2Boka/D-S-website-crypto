@@ -2,9 +2,8 @@
  * Coinbit24 website configuration
  * (The CRYPTORISE_CONFIG object name is retained for existing integrations.)
  *
- * META_PIXEL_ID: paste the numeric Meta Pixel ID between the quotes, for example:
- *   META_PIXEL_ID: '123456789012345'
- * Leave it empty to disable Meta Pixel completely. See README.md for testing.
+ * META_PIXEL_ID: Meta Pixel ID used for PageView and Telegram CTA Contact tracking.
+ * Set it to an empty string to disable Meta Pixel completely. See README.md.
  *
  * USDT_INR_RATE: keep this in sync with the RATES value in the Telegram bot.
  * INR_TO_PKR and INR_TO_BDT convert that INR base into the Urdu and Bengali
@@ -12,7 +11,7 @@
  * values change. HTML amounts remain the no-JavaScript fallbacks.
  */
 window.CRYPTORISE_CONFIG = {
-  META_PIXEL_ID: '',
+  META_PIXEL_ID: '1778431116560705',
   USDT_INR_RATE: 135,
   INR_TO_PKR: 2.983277,
   INR_TO_BDT: 1.34951

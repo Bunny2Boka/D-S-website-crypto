@@ -33,25 +33,17 @@ The JavaScript configuration object remains `window.CRYPTORISE_CONFIG` so existi
 
 The Telegram CTA keeps the existing `#telegram-cta` anchor, `target="_blank"`, `rel="noopener noreferrer"`, `data-event="Contact"`, and `data-destination="telegram"` attributes. The delegated contact-tracking listener is unchanged.
 
-## Add a Meta Pixel ID
+## Meta Pixel
 
-There is one JavaScript configuration location:
-
-**`assets/site.js` → `META_PIXEL_ID`**
-
-Replace the empty value with the numeric pixel ID:
+The Meta Pixel ID is configured in one place: **`assets/site.js` -> `META_PIXEL_ID`**.
 
 ```js
 window.CRYPTORISE_CONFIG = {
-  META_PIXEL_ID: '123456789012345'
+  META_PIXEL_ID: '1778431116560705'
 };
 ```
 
-When the value is empty, the Meta Pixel library is not loaded and no Meta events are sent. When configured, the standard pixel bootstrap in each landing page's `<head>` initializes the pixel and sends its standard PageView event.
-
-### Noscript fallback
-
-For complete no-JavaScript Pixel coverage after configuring an ID, replace `META_PIXEL_ID` with the same numeric ID in the documented noscript template within each of the four landing pages, then uncomment that template. The template is located immediately after the Pixel bootstrap in each page's `<head>`. It is commented out while Pixel is disabled so no Meta request occurs.
+Each landing page head runs the standard Pixel bootstrap, initializes Pixel `1778431116560705`, and sends one `PageView`. The matching `<noscript>` image fallback is active in all four landing pages. Setting `META_PIXEL_ID` to an empty string disables the Pixel loader.
 
 ### Verify Contact in Meta Events Manager
 
