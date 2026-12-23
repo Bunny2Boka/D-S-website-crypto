@@ -72,4 +72,4 @@ The displayed USDT/INR rate is controlled by `USDT_INR_RATE` in **`assets/site.j
 
 ## Deployment
 
-The production site is deployed at `https://d-s-website-crypto.vercel.app/`. Reference folders are kept locally and ignored by Git; only the production copies under `assets/` are deployed.
+The production site is deployed at `https://d-s-website-coin.vercel.app/`. Reference folders are kept locally and ignored by Git; only the production copies under `assets/` are deployed.

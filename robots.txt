@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://d-s-website-crypto.vercel.app/sitemap.xml
+Sitemap: https://d-s-website-coin.vercel.app/sitemap.xml
