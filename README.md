@@ -69,7 +69,7 @@ INR_TO_PKR: 2.983277,
 INR_TO_BDT: 1.34951
 ```
 
-With an INR base of 135, this displays approximately `Rs 402.74` in Urdu and `৳182.18` in Bengali. Update both conversion factors whenever currency values change. The HTML amounts are no-JavaScript fallbacks and must be updated alongside the configuration; JavaScript replaces them with calculated values when available.
+With an INR base of 132, this displays approximately `Rs 393.79` in Urdu and `৳178.14` in Bengali. Update both conversion factors whenever currency values change. The HTML amounts are no-JavaScript fallbacks and must be updated alongside the configuration; JavaScript replaces them with calculated values when available.
 
 ## Deployment
 
