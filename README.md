@@ -39,11 +39,11 @@ The Meta Pixel ID is configured in one place: **`assets/site.js` -> `META_PIXEL_
 
 ```js
 window.CRYPTORISE_CONFIG = {
-  META_PIXEL_ID: '1778431116560705'
+  META_PIXEL_ID: '1534071328573220'
 };
 ```
 
-Each landing page head runs the standard Pixel bootstrap, initializes Pixel `1778431116560705`, and sends one `PageView`. The matching `<noscript>` image fallback is active in all four landing pages. Setting `META_PIXEL_ID` to an empty string disables the Pixel loader.
+Each landing page head runs the standard Pixel bootstrap, initializes Pixel `1534071328573220`, and sends one `PageView`. The matching `<noscript>` image fallback is active in all four landing pages. Setting `META_PIXEL_ID` to an empty string disables the Pixel loader.
 
 ### Verify Contact in Meta Events Manager
 

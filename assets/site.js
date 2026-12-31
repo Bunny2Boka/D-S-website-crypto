@@ -11,7 +11,7 @@
  * values change. HTML amounts remain the no-JavaScript fallbacks.
  */
 window.CRYPTORISE_CONFIG = {
-  META_PIXEL_ID: '1778431116560705',
+  META_PIXEL_ID: '1534071328573220',
   USDT_INR_RATE: 132,
   INR_TO_PKR: 2.983277,
   INR_TO_BDT: 1.34951
